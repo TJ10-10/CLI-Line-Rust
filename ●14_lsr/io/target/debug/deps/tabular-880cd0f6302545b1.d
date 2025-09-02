@@ -1,0 +1,11 @@
+/home/tj-10/03.Projects/02.projects/04.Publication/Rust/CLI_Line_Rust/No.1/14_lsr/io/target/debug/deps/tabular-880cd0f6302545b1.d: /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/lib.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/column_spec.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/error.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/macros.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/row.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/table.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/width_string.rs
+
+/home/tj-10/03.Projects/02.projects/04.Publication/Rust/CLI_Line_Rust/No.1/14_lsr/io/target/debug/deps/libtabular-880cd0f6302545b1.rmeta: /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/lib.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/column_spec.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/error.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/macros.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/row.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/table.rs /home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/width_string.rs
+
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/lib.rs:
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/column_spec.rs:
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/error.rs:
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/macros.rs:
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/row.rs:
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/table.rs:
+/home/tj-10/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tabular-0.2.0/src/width_string.rs:
